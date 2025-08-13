@@ -1,0 +1,134 @@
+.container{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.nav-left-section>img{
+    width: 150px;
+    margin-left: 30px;
+    
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    position: sticky;
+    top: 0;
+}
+.nav-right-section>a{
+    text-decoration: none;
+    color: black;
+    margin: 15px;
+    font-weight: bold;
+    font-size: 18px;
+}
+.login-buttn{
+    background-color: rgb(247, 159, 6);
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 18px;
+    margin-right: 20px;
+}
+.login-buttn:hover{
+     box-shadow: transparent;
+    
+    cursor: pointer;
+}
+.hero-section{
+    display: flex;
+}
+.hero-left-section{
+    width: 45%;
+    padding: 20px 0;
+}
+.hero-left-section>img{
+    width: 44%;
+    height: 700px;
+    margin: 0;
+    padding: 0;
+    position: fixed;
+}
+
+.hero-right-section{
+    width:50% ;
+    text-align: center;
+    margin-top: 70px;
+    margin-left: 60px;
+    
+}
+.heading-class{
+    
+    margin-top: 70px;
+    font-size: 22px;
+    font-weight: 300px;
+}
+.heading-class>p{
+    margin-top: 40px;
+}
+.email-field>input{
+    width: 50%;
+    padding: 10px 10px;background-color: whitesmoke;
+    border: none;
+    border-radius: 8px;
+    margin: 20px;
+    font-size: 17px;
+    font-weight: lighter;
+    outline: none;
+    opacity: 0.7;
+
+}
+.password-field>input{
+    width: 50%;
+    padding: 10px 10px;background-color: whitesmoke;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 17px;
+    font-weight: lighter;
+    outline: none;
+    opacity: 0.7;
+}
+.para>p{
+    font-size: 10px;
+    text-align: center;
+    width: 400px;
+    margin: auto;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+.btn-class>button{
+    width: 53%;
+    padding: 10px 10px;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    font-size: 17px;
+    background-color:rgb(240, 159, 6) ;
+    font-weight: bold;
+
+}
+.FP-class{
+    color: red;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+.p1{
+    font-size:15px;
+    display: inline;
+    
+    
+}
+.a1{
+    text-decoration: none;
+    color: rgb(80, 147, 189);
+    
+
+
+}
+   
+
+
+
